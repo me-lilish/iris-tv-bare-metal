@@ -1,6 +1,6 @@
 # Build one milestone:   make M=m1        -> m1/m1.bin  (+ m1/m1.lst disassembly)
 # Clean it:              make M=m1 clean
-# Run from the MSYS2 MINGW64 shell inside IRIS-TV-lab/os.
+# Run from the MSYS2 MINGW64 shell inside bare-metal/.
 
 M      ?= m1
 CROSS  := arm-none-eabi-
